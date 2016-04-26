@@ -1,4 +1,4 @@
-Welcome to the ZOOBrno wiki!
+_Welcome to the ZOOBrno wiki!_
 
 
-Read About Page for more information about application.
+**Read About Page for more information about application.**
