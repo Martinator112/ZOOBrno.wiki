@@ -1,4 +1,4 @@
-# Work descriptions:
+# Work documentation:
 
 * [Martin](http://martinator112.github.io/martin_praca.html)
 * [Jakub](http://martinator112.github.io/jakub_praca.html)
